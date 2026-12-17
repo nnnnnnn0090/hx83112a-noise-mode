@@ -1,0 +1,6 @@
+id=hx83112a_noise_mode
+name=HX83112A ゴーストタッチ対策（充電器ノイズモード固定）
+version=v1.0
+versionCode=1
+author=nnnnnnn0090
+description=Himax HX83112A のタッチチップを常に充電器ノイズ対策モードにして、ゴーストタッチを減らします。Mode1 RETRO II (MD06P) で確認。
